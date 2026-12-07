@@ -1,0 +1,302 @@
+[
+  {
+    "chunk_id": "HR-014",
+    "text": "POL-HR-014: Remote Work Policy. Employees who have completed their probation period may work remotely for up to three days per week. Employees must obtain manager approval and remain available during core working hours from 10 AM to 4 PM.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "HR-022",
+    "text": "POL-HR-022: Employee Resignation Policy. Employees must provide 30 calendar days of written notice before resignation. Managers may approve a shorter notice period in exceptional circumstances.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "IT-008",
+    "text": "POL-IT-008: Password Security Policy. All employee passwords must contain at least 14 characters. Passwords must be changed every 180 days. Passwords must never be shared with colleagues.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "FIN-031",
+    "text": "POL-FIN-031: Travel Reimbursement Policy. Employees can claim eligible business travel expenses up to INR 15000 per trip. Claims must be submitted with receipts within 30 days of completing the trip.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "LEAVE-005",
+    "text": "POL-LEAVE-005: Annual Leave Policy. Full-time employees receive 18 paid annual leave days per calendar year. Leave requests should be submitted at least five working days in advance.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "SEC-019",
+    "text": "POL-SEC-019: Employee Access Badge Policy. Lost or stolen office access badges must be reported to the security team within two hours. Replacement badges are issued after identity verification.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "IT-012",
+    "text": "Account Security Incident Policy. Employees who suspect that their account has been compromised must immediately contact the IT security team and request an account lock. They must not continue using a potentially compromised account.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "HR-011",
+    "text": "Sick Leave Policy. Full-time employees are entitled to 10 paid sick leave days annually. Employees should notify their manager as soon as possible when illness prevents them from working.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "IT-025",
+    "text": "Company Equipment Repair Policy. The company covers repair costs for laptops damaged by normal wear and manufacturing defects. Employees must submit equipment problems through the IT helpdesk. Initial assessment takes two business days.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "HR-006",
+    "text": "Probation Policy. New employees complete a six-month probation period. Performance and conduct are reviewed before confirmation of permanent employment. Managers communicate the confirmation decision in writing.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "HR-030",
+    "text": "Parental Leave Policy. Eligible employees are entitled to up to 26 weeks of maternity leave in accordance with applicable company policy and statutory eligibility requirements. Employees should contact HR to begin the application process.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "FIN-014",
+    "text": "Salary Advance Policy. Eligible employees may request a salary advance for genuine financial emergencies. Requests must be submitted to the HR and Finance departments for approval. Approved advances are recovered through subsequent payroll deductions.",
+    "synthetic": false
+  },
+  {
+    "chunk_id": "SYN-FAC-01",
+    "text": "Office Facilities - Benchmark Sample 1. Employees can request desk adjustments through the facilities portal. Requests are reviewed by the workplace team. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-FAC-02",
+    "text": "Office Facilities - Benchmark Sample 2. Employees can request desk adjustments through the facilities portal. Requests are reviewed by the workplace team. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-FAC-03",
+    "text": "Office Facilities - Benchmark Sample 3. Employees can request desk adjustments through the facilities portal. Requests are reviewed by the workplace team. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-FAC-04",
+    "text": "Office Facilities - Benchmark Sample 4. Employees can request desk adjustments through the facilities portal. Requests are reviewed by the workplace team. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-FAC-05",
+    "text": "Office Facilities - Benchmark Sample 5. Employees can request desk adjustments through the facilities portal. Requests are reviewed by the workplace team. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-FAC-06",
+    "text": "Office Facilities - Benchmark Sample 6. Employees can request desk adjustments through the facilities portal. Requests are reviewed by the workplace team. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-TRN-01",
+    "text": "Training Policy - Benchmark Sample 1. Employees may register for professional development workshops through the learning management system. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-TRN-02",
+    "text": "Training Policy - Benchmark Sample 2. Employees may register for professional development workshops through the learning management system. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-TRN-03",
+    "text": "Training Policy - Benchmark Sample 3. Employees may register for professional development workshops through the learning management system. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-TRN-04",
+    "text": "Training Policy - Benchmark Sample 4. Employees may register for professional development workshops through the learning management system. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-TRN-05",
+    "text": "Training Policy - Benchmark Sample 5. Employees may register for professional development workshops through the learning management system. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-TRN-06",
+    "text": "Training Policy - Benchmark Sample 6. Employees may register for professional development workshops through the learning management system. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-EVT-01",
+    "text": "Company Events - Benchmark Sample 1. The events team coordinates employee gatherings, internal celebrations, and quarterly town halls. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-EVT-02",
+    "text": "Company Events - Benchmark Sample 2. The events team coordinates employee gatherings, internal celebrations, and quarterly town halls. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-EVT-03",
+    "text": "Company Events - Benchmark Sample 3. The events team coordinates employee gatherings, internal celebrations, and quarterly town halls. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-EVT-04",
+    "text": "Company Events - Benchmark Sample 4. The events team coordinates employee gatherings, internal celebrations, and quarterly town halls. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-EVT-05",
+    "text": "Company Events - Benchmark Sample 5. The events team coordinates employee gatherings, internal celebrations, and quarterly town halls. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-EVT-06",
+    "text": "Company Events - Benchmark Sample 6. The events team coordinates employee gatherings, internal celebrations, and quarterly town halls. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-COM-01",
+    "text": "Internal Communications - Benchmark Sample 1. Company announcements are distributed through the internal communications platform. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-COM-02",
+    "text": "Internal Communications - Benchmark Sample 2. Company announcements are distributed through the internal communications platform. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-COM-03",
+    "text": "Internal Communications - Benchmark Sample 3. Company announcements are distributed through the internal communications platform. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-COM-04",
+    "text": "Internal Communications - Benchmark Sample 4. Company announcements are distributed through the internal communications platform. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-COM-05",
+    "text": "Internal Communications - Benchmark Sample 5. Company announcements are distributed through the internal communications platform. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-COM-06",
+    "text": "Internal Communications - Benchmark Sample 6. Company announcements are distributed through the internal communications platform. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PROC-01",
+    "text": "Procurement Policy - Benchmark Sample 1. Department heads submit purchase requests through the procurement workflow for review. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PROC-02",
+    "text": "Procurement Policy - Benchmark Sample 2. Department heads submit purchase requests through the procurement workflow for review. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PROC-03",
+    "text": "Procurement Policy - Benchmark Sample 3. Department heads submit purchase requests through the procurement workflow for review. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PROC-04",
+    "text": "Procurement Policy - Benchmark Sample 4. Department heads submit purchase requests through the procurement workflow for review. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PROC-05",
+    "text": "Procurement Policy - Benchmark Sample 5. Department heads submit purchase requests through the procurement workflow for review. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PROC-06",
+    "text": "Procurement Policy - Benchmark Sample 6. Department heads submit purchase requests through the procurement workflow for review. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-VIS-01",
+    "text": "Visitor Management - Benchmark Sample 1. Visitors must be registered by their host and follow the reception team's instructions. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-VIS-02",
+    "text": "Visitor Management - Benchmark Sample 2. Visitors must be registered by their host and follow the reception team's instructions. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-VIS-03",
+    "text": "Visitor Management - Benchmark Sample 3. Visitors must be registered by their host and follow the reception team's instructions. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-VIS-04",
+    "text": "Visitor Management - Benchmark Sample 4. Visitors must be registered by their host and follow the reception team's instructions. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-VIS-05",
+    "text": "Visitor Management - Benchmark Sample 5. Visitors must be registered by their host and follow the reception team's instructions. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-VIS-06",
+    "text": "Visitor Management - Benchmark Sample 6. Visitors must be registered by their host and follow the reception team's instructions. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PARK-01",
+    "text": "Parking Guidelines - Benchmark Sample 1. Employees may request parking access through workplace administration, subject to availability. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PARK-02",
+    "text": "Parking Guidelines - Benchmark Sample 2. Employees may request parking access through workplace administration, subject to availability. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PARK-03",
+    "text": "Parking Guidelines - Benchmark Sample 3. Employees may request parking access through workplace administration, subject to availability. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PARK-04",
+    "text": "Parking Guidelines - Benchmark Sample 4. Employees may request parking access through workplace administration, subject to availability. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PARK-05",
+    "text": "Parking Guidelines - Benchmark Sample 5. Employees may request parking access through workplace administration, subject to availability. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-PARK-06",
+    "text": "Parking Guidelines - Benchmark Sample 6. Employees may request parking access through workplace administration, subject to availability. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-MEET-01",
+    "text": "Meeting Room Guidelines - Benchmark Sample 1. Meeting rooms should be reserved through the shared calendar and released when no longer required. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-MEET-02",
+    "text": "Meeting Room Guidelines - Benchmark Sample 2. Meeting rooms should be reserved through the shared calendar and released when no longer required. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-MEET-03",
+    "text": "Meeting Room Guidelines - Benchmark Sample 3. Meeting rooms should be reserved through the shared calendar and released when no longer required. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-MEET-04",
+    "text": "Meeting Room Guidelines - Benchmark Sample 4. Meeting rooms should be reserved through the shared calendar and released when no longer required. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-MEET-05",
+    "text": "Meeting Room Guidelines - Benchmark Sample 5. Meeting rooms should be reserved through the shared calendar and released when no longer required. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  },
+  {
+    "chunk_id": "SYN-MEET-06",
+    "text": "Meeting Room Guidelines - Benchmark Sample 6. Meeting rooms should be reserved through the shared calendar and released when no longer required. This synthetic benchmark record is included for retrieval evaluation and is not an authoritative company policy.",
+    "synthetic": true
+  }
+]

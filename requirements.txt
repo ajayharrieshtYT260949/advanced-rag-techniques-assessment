@@ -1,0 +1,5 @@
+﻿numpy
+requests
+rank-bm25
+sentence-transformers
+pytest
