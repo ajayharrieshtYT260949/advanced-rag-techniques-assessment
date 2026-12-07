@@ -1,0 +1,110 @@
+[
+  {
+    "chunk_id": "HR-014",
+    "department": "HR",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "HR-022",
+    "department": "HR",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "IT-008",
+    "department": "IT",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "FIN-031",
+    "department": "Finance",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "LEAVE-005",
+    "department": "HR",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "SEC-019",
+    "department": "Security",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "IT-012",
+    "department": "IT",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "HR-011",
+    "department": "HR",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "IT-025",
+    "department": "IT",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "HR-006",
+    "department": "HR",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "HR-030",
+    "department": "HR",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  },
+  {
+    "chunk_id": "FIN-014",
+    "department": "Finance",
+    "doc_type": "policy",
+    "year": null,
+    "confidentiality": "internal",
+    "status": "unknown",
+    "metadata_basis": "department derived from document ID; internal classification is an assessment assumption"
+  }
+]
