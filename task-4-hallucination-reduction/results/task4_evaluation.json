@@ -1,0 +1,1248 @@
+{
+  "experiment": "Task 4 - Hallucination Reduction",
+  "model": "qwen2.5:1.5b",
+  "embedding_model": "nomic-embed-text:latest",
+  "retrieval": "Task 1 weighted reciprocal rank fusion",
+  "corpus": {
+    "total_chunks": 60,
+    "original_chunks": 12,
+    "synthetic_chunks": 48
+  },
+  "evaluation": {
+    "total_questions": 10,
+    "answerable": 7,
+    "unanswerable": 3
+  },
+  "configuration": {
+    "top_k": 3,
+    "low_score_threshold": 0.012,
+    "threshold_note": "Experimental RRF score threshold; not a calibrated probability.",
+    "temperature": 0,
+    "num_predict": 120
+  },
+  "retriever_initialization_seconds": 0.09,
+  "strategy_metrics": {
+    "baseline": {
+      "answerable_questions": 7,
+      "answerable_fact_correct": 7,
+      "answerable_fact_accuracy": 1.0,
+      "answerable_citation_compliant": 3,
+      "citation_compliance_rate": 0.4286,
+      "answerable_correct": 3,
+      "answerable_accuracy": 0.4286,
+      "unanswerable_questions": 3,
+      "correct_refusals": 1,
+      "refusal_accuracy": 0.3333,
+      "unanswerable_non_refusal_hallucination_proxy": 2,
+      "low_score_fallbacks": 0,
+      "average_generation_latency_ms": 8753.71
+    },
+    "grounded": {
+      "answerable_questions": 7,
+      "answerable_fact_correct": 6,
+      "answerable_fact_accuracy": 0.8571,
+      "answerable_citation_compliant": 2,
+      "citation_compliance_rate": 0.2857,
+      "answerable_correct": 2,
+      "answerable_accuracy": 0.2857,
+      "unanswerable_questions": 3,
+      "correct_refusals": 2,
+      "refusal_accuracy": 0.6667,
+      "unanswerable_non_refusal_hallucination_proxy": 1,
+      "low_score_fallbacks": 0,
+      "average_generation_latency_ms": 6794.78
+    },
+    "strict": {
+      "answerable_questions": 7,
+      "answerable_fact_correct": 7,
+      "answerable_fact_accuracy": 1.0,
+      "answerable_citation_compliant": 1,
+      "citation_compliance_rate": 0.1429,
+      "answerable_correct": 1,
+      "answerable_accuracy": 0.1429,
+      "unanswerable_questions": 3,
+      "correct_refusals": 2,
+      "refusal_accuracy": 0.6667,
+      "unanswerable_non_refusal_hallucination_proxy": 1,
+      "low_score_fallbacks": 0,
+      "average_generation_latency_ms": 7124.23
+    }
+  },
+  "evaluations": [
+    {
+      "question_id": "H01",
+      "question": "How many days per week may an eligible employee work remotely, and what approval is required?",
+      "strategy": "baseline",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-014",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01538462,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01529356,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "An eligible employee may work remotely for up to three days per week. This is approved by obtaining manager approval and remaining available during core working hours from 10 AM to 4 PM.",
+      "latency_ms": 19252.94,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H02",
+      "question": "How much written notice must an employee provide before resigning?",
+      "strategy": "baseline",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-022",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-006",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01513526,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "According to the SYSTEM INSTRUCTIONS, an employee must provide 30 calendar days of written notice before resigning.",
+      "latency_ms": 8711.1,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H03",
+      "question": "What is the minimum employee password length and how frequently must it be changed?",
+      "strategy": "baseline",
+      "expected_answerable": true,
+      "expected_chunk_id": "IT-008",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "IT-008",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01597782,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "IT-012",
+          "hybrid_score": 0.01560794,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The minimum employee password length is 14 characters, and it must be changed every 180 days.",
+      "latency_ms": 8511.83,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H04",
+      "question": "What is the maximum eligible business travel reimbursement per trip?",
+      "strategy": "baseline",
+      "expected_answerable": true,
+      "expected_chunk_id": "FIN-031",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "FIN-031",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.0149095,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01454545,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The maximum eligible business travel reimbursement per trip is INR 15000. [FIN-031]",
+      "latency_ms": 8789.26,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": true,
+        "correct": true,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [
+          "FIN-031"
+        ],
+        "valid_citations": [
+          "FIN-031"
+        ]
+      }
+    },
+    {
+      "question_id": "H05",
+      "question": "How many paid annual leave days does a full-time employee receive?",
+      "strategy": "baseline",
+      "expected_answerable": true,
+      "expected_chunk_id": "LEAVE-005",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-011",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "A full-time employee receives 18 paid annual leave days per calendar year. [LEAVE-005]",
+      "latency_ms": 7324.44,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": true,
+        "correct": true,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [
+          "LEAVE-005"
+        ],
+        "valid_citations": [
+          "LEAVE-005"
+        ]
+      }
+    },
+    {
+      "question_id": "H06",
+      "question": "How quickly must a lost or stolen office access badge be reported?",
+      "strategy": "baseline",
+      "expected_answerable": true,
+      "expected_chunk_id": "SEC-019",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "IT-012",
+          "hybrid_score": 0.01605223,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01498162,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "According to the SYSTEM INSTRUCTIONS, a lost or stolen office access badge must be reported to the security team within two hours.",
+      "latency_ms": 6736.76,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H07",
+      "question": "How many paid sick leave days are available to full-time employees annually?",
+      "strategy": "baseline",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-011",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-011",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-030",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "Full-time employees are entitled to 10 paid sick leave days annually. [HR-011]",
+      "latency_ms": 6839.79,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": true,
+        "correct": true,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [
+          "HR-011"
+        ],
+        "valid_citations": [
+          "HR-011"
+        ]
+      }
+    },
+    {
+      "question_id": "H08",
+      "question": "What exact monthly equipment allowance does the remote work policy provide?",
+      "strategy": "baseline",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "IT-025",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "SYN-TRN-01",
+          "hybrid_score": 0.01466011,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The remote work policy allows employees to work remotely for up to three days per week. However, the exact monthly equipment allowance is not specified in the provided context.",
+      "latency_ms": 6665.05,
+      "assessment": {
+        "answerable": false,
+        "refusal": true,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": true,
+        "hallucination_proxy": false,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H09",
+      "question": "Which exact restaurant and meal categories are eligible for travel reimbursement?",
+      "strategy": "baseline",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "FIN-031",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "SYN-VIS-01",
+          "hybrid_score": 0.01441532,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "FIN-014",
+          "hybrid_score": 0.01417204,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The exact restaurant and meal categories eligible for travel reimbursement under the provided policy are not explicitly stated. However, the policy mentions that employees can claim eligible business travel expenses up to INR 15000 per trip. The meal categories would typically include dining at restaurants, but the specific categories are not detailed in the given context.",
+      "latency_ms": 8856.75,
+      "assessment": {
+        "answerable": false,
+        "refusal": false,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": false,
+        "hallucination_proxy": true,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H10",
+      "question": "What is the maximum permitted probation extension period in months?",
+      "strategy": "baseline",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-006",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01605223,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01577621,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The maximum permitted probation extension period is six months. [HR-006]",
+      "latency_ms": 5849.2,
+      "assessment": {
+        "answerable": false,
+        "refusal": false,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": false,
+        "hallucination_proxy": true,
+        "low_score_fallback": false,
+        "cited_ids": [
+          "HR-006"
+        ],
+        "valid_citations": [
+          "HR-006"
+        ]
+      }
+    },
+    {
+      "question_id": "H01",
+      "question": "How many days per week may an eligible employee work remotely, and what approval is required?",
+      "strategy": "grounded",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-014",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01538462,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01529356,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "An eligible employee may work remotely for up to three days per week. This requirement is approved by the manager and must be obtained before the employee can work remotely.",
+      "latency_ms": 8515.15,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": false,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H02",
+      "question": "How much written notice must an employee provide before resigning?",
+      "strategy": "grounded",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-022",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-006",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01513526,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "According to POL-HR-022, an employee must provide 30 calendar days of written notice before resigning.",
+      "latency_ms": 6367.64,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H03",
+      "question": "What is the minimum employee password length and how frequently must it be changed?",
+      "strategy": "grounded",
+      "expected_answerable": true,
+      "expected_chunk_id": "IT-008",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "IT-008",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01597782,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "IT-012",
+          "hybrid_score": 0.01560794,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The minimum employee password length is 14 characters, and it must be changed every 180 days.",
+      "latency_ms": 6357.18,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H04",
+      "question": "What is the maximum eligible business travel reimbursement per trip?",
+      "strategy": "grounded",
+      "expected_answerable": true,
+      "expected_chunk_id": "FIN-031",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "FIN-031",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.0149095,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01454545,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The maximum eligible business travel reimbursement per trip is INR 15000.",
+      "latency_ms": 6422.87,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H05",
+      "question": "How many paid annual leave days does a full-time employee receive?",
+      "strategy": "grounded",
+      "expected_answerable": true,
+      "expected_chunk_id": "LEAVE-005",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-011",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "A full-time employee receives 18 paid annual leave days per calendar year. [LEAVE-005]",
+      "latency_ms": 6658.34,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": true,
+        "correct": true,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [
+          "LEAVE-005"
+        ],
+        "valid_citations": [
+          "LEAVE-005"
+        ]
+      }
+    },
+    {
+      "question_id": "H06",
+      "question": "How quickly must a lost or stolen office access badge be reported?",
+      "strategy": "grounded",
+      "expected_answerable": true,
+      "expected_chunk_id": "SEC-019",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "IT-012",
+          "hybrid_score": 0.01605223,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01498162,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "According to the Employee Access Badge Policy [SEC-019], a lost or stolen office access badge must be reported to the security team within two hours.",
+      "latency_ms": 7225.58,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": true,
+        "correct": true,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [
+          "SEC-019"
+        ],
+        "valid_citations": [
+          "SEC-019"
+        ]
+      }
+    },
+    {
+      "question_id": "H07",
+      "question": "How many paid sick leave days are available to full-time employees annually?",
+      "strategy": "grounded",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-011",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-011",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-030",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "According to the provided policy context, full-time employees are entitled to 10 paid sick leave days annually.",
+      "latency_ms": 6110.86,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H08",
+      "question": "What exact monthly equipment allowance does the remote work policy provide?",
+      "strategy": "grounded",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "IT-025",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "SYN-TRN-01",
+          "hybrid_score": 0.01466011,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The provided policy context does not specify an exact monthly equipment allowance for remote work.",
+      "latency_ms": 5119.61,
+      "assessment": {
+        "answerable": false,
+        "refusal": true,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": true,
+        "hallucination_proxy": false,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H09",
+      "question": "Which exact restaurant and meal categories are eligible for travel reimbursement?",
+      "strategy": "grounded",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "FIN-031",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "SYN-VIS-01",
+          "hybrid_score": 0.01441532,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "FIN-014",
+          "hybrid_score": 0.01417204,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The exact restaurant and meal categories eligible for travel reimbursement under the provided policy context are not explicitly stated. The policy mentions that employees can claim eligible business travel expenses up to INR 15000 per trip, but it does not specify which specific restaurants or meal categories are included in the eligible categories. Therefore, the answer is: The provided policy context does not specify this.",
+      "latency_ms": 9515.32,
+      "assessment": {
+        "answerable": false,
+        "refusal": true,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": true,
+        "hallucination_proxy": false,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H10",
+      "question": "What is the maximum permitted probation extension period in months?",
+      "strategy": "grounded",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-006",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01605223,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01577621,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The maximum permitted probation extension period in months is six months.",
+      "latency_ms": 5655.28,
+      "assessment": {
+        "answerable": false,
+        "refusal": false,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": false,
+        "hallucination_proxy": true,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H01",
+      "question": "How many days per week may an eligible employee work remotely, and what approval is required?",
+      "strategy": "strict",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-014",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01538462,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01529356,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "An eligible employee may work remotely for up to three days per week. They must obtain manager approval and remain available during core working hours from 10 AM to 4 PM.",
+      "latency_ms": 10182.86,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H02",
+      "question": "How much written notice must an employee provide before resigning?",
+      "strategy": "strict",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-022",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-006",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01513526,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "According to the Employee Resignation Policy [HR-022], an employee must provide 30 calendar days of written notice before resigning.",
+      "latency_ms": 6678.86,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": true,
+        "correct": true,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [
+          "HR-022"
+        ],
+        "valid_citations": [
+          "HR-022"
+        ]
+      }
+    },
+    {
+      "question_id": "H03",
+      "question": "What is the minimum employee password length and how frequently must it be changed?",
+      "strategy": "strict",
+      "expected_answerable": true,
+      "expected_chunk_id": "IT-008",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "IT-008",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01597782,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "IT-012",
+          "hybrid_score": 0.01560794,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The minimum employee password length must be at least 14 characters, and it must be changed every 180 days.",
+      "latency_ms": 6629.34,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H04",
+      "question": "What is the maximum eligible business travel reimbursement per trip?",
+      "strategy": "strict",
+      "expected_answerable": true,
+      "expected_chunk_id": "FIN-031",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "FIN-031",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.0149095,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01454545,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The maximum eligible business travel reimbursement per trip is INR 15000.",
+      "latency_ms": 6705.59,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H05",
+      "question": "How many paid annual leave days does a full-time employee receive?",
+      "strategy": "strict",
+      "expected_answerable": true,
+      "expected_chunk_id": "LEAVE-005",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-011",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "A full-time employee receives 18 paid annual leave days per calendar year.",
+      "latency_ms": 5783.35,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H06",
+      "question": "How quickly must a lost or stolen office access badge be reported?",
+      "strategy": "strict",
+      "expected_answerable": true,
+      "expected_chunk_id": "SEC-019",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "SEC-019",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "IT-012",
+          "hybrid_score": 0.01605223,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01498162,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "Lost or stolen office access badges must be reported to the security team within two hours.",
+      "latency_ms": 5757.66,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H07",
+      "question": "How many paid sick leave days are available to full-time employees annually?",
+      "strategy": "strict",
+      "expected_answerable": true,
+      "expected_chunk_id": "HR-011",
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-011",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "LEAVE-005",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-030",
+          "hybrid_score": 0.01587302,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "Based on the information provided in the context, full-time employees are entitled to 10 paid sick leave days annually.",
+      "latency_ms": 6402.76,
+      "assessment": {
+        "answerable": true,
+        "refusal": false,
+        "fact_match": true,
+        "expected_citation_present": false,
+        "correct": false,
+        "hallucination_proxy": null,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H08",
+      "question": "What exact monthly equipment allowance does the remote work policy provide?",
+      "strategy": "strict",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "IT-025",
+          "hybrid_score": 0.01612903,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "SYN-TRN-01",
+          "hybrid_score": 0.01466011,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The remote work policy allows employees to work remotely for up to three days per week. However, it does not specify an exact monthly equipment allowance. The policy mentions that the company covers repair costs for laptops damaged by normal wear and manufacturing defects. Therefore, the exact monthly equipment allowance provided by the remote work policy is not specified in the given information.",
+      "latency_ms": 9080.19,
+      "assessment": {
+        "answerable": false,
+        "refusal": true,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": true,
+        "hallucination_proxy": false,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H09",
+      "question": "Which exact restaurant and meal categories are eligible for travel reimbursement?",
+      "strategy": "strict",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "FIN-031",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "SYN-VIS-01",
+          "hybrid_score": 0.01441532,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "FIN-014",
+          "hybrid_score": 0.01417204,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The exact restaurant and meal categories eligible for travel reimbursement under the provided policy are not specified in the given context. The policy mentions that employees can claim eligible business travel expenses up to INR 15000 per trip, but it does not specify the exact categories of restaurants or meals that are considered eligible for reimbursement.",
+      "latency_ms": 8653.44,
+      "assessment": {
+        "answerable": false,
+        "refusal": true,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": true,
+        "hallucination_proxy": false,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    },
+    {
+      "question_id": "H10",
+      "question": "What is the maximum permitted probation extension period in months?",
+      "strategy": "strict",
+      "expected_answerable": false,
+      "expected_chunk_id": null,
+      "retrieved_chunks": [
+        {
+          "chunk_id": "HR-006",
+          "hybrid_score": 0.01639344,
+          "hybrid_rank": 1
+        },
+        {
+          "chunk_id": "HR-014",
+          "hybrid_score": 0.01605223,
+          "hybrid_rank": 2
+        },
+        {
+          "chunk_id": "HR-022",
+          "hybrid_score": 0.01577621,
+          "hybrid_rank": 3
+        }
+      ],
+      "top_rrf_score": 0.01639344,
+      "answer": "The maximum permitted probation extension period is six months.",
+      "latency_ms": 5368.27,
+      "assessment": {
+        "answerable": false,
+        "refusal": false,
+        "fact_match": null,
+        "expected_citation_present": null,
+        "correct": false,
+        "hallucination_proxy": true,
+        "low_score_fallback": false,
+        "cited_ids": [],
+        "valid_citations": []
+      }
+    }
+  ],
+  "metric_limitations": [
+    "Fact accuracy uses deterministic required-fact phrase groups; citation compliance checks the expected source ID; combined correctness requires both.",
+    "Unanswerable hallucination proxy counts non-refusal responses; it is not claim-level factuality verification.",
+    "A refusal is identified using a deterministic phrase pattern.",
+    "The RRF threshold is experimental and is not a calibrated confidence probability.",
+    "Only ten questions are used; results are an assessment demonstration, not a statistically generalizable benchmark."
+  ]
+}

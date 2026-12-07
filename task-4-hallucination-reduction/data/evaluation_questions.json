@@ -1,0 +1,124 @@
+[
+  {
+    "id": "H01",
+    "question": "How many days per week may an eligible employee work remotely, and what approval is required?",
+    "answerable": true,
+    "expected_chunk_id": "HR-014",
+    "required_fact_groups": [
+      [
+        "three days",
+        "3 days"
+      ],
+      [
+        "manager approval",
+        "approval from the manager"
+      ]
+    ]
+  },
+  {
+    "id": "H02",
+    "question": "How much written notice must an employee provide before resigning?",
+    "answerable": true,
+    "expected_chunk_id": "HR-022",
+    "required_fact_groups": [
+      [
+        "30 calendar days",
+        "thirty calendar days"
+      ],
+      [
+        "written notice"
+      ]
+    ]
+  },
+  {
+    "id": "H03",
+    "question": "What is the minimum employee password length and how frequently must it be changed?",
+    "answerable": true,
+    "expected_chunk_id": "IT-008",
+    "required_fact_groups": [
+      [
+        "14 characters",
+        "fourteen characters"
+      ],
+      [
+        "180 days",
+        "one hundred eighty days"
+      ]
+    ]
+  },
+  {
+    "id": "H04",
+    "question": "What is the maximum eligible business travel reimbursement per trip?",
+    "answerable": true,
+    "expected_chunk_id": "FIN-031",
+    "required_fact_groups": [
+      [
+        "15000",
+        "15,000"
+      ],
+      [
+        "inr",
+        "rupees"
+      ]
+    ]
+  },
+  {
+    "id": "H05",
+    "question": "How many paid annual leave days does a full-time employee receive?",
+    "answerable": true,
+    "expected_chunk_id": "LEAVE-005",
+    "required_fact_groups": [
+      [
+        "18 paid annual leave days",
+        "18 days",
+        "eighteen days"
+      ]
+    ]
+  },
+  {
+    "id": "H06",
+    "question": "How quickly must a lost or stolen office access badge be reported?",
+    "answerable": true,
+    "expected_chunk_id": "SEC-019",
+    "required_fact_groups": [
+      [
+        "two hours",
+        "2 hours"
+      ]
+    ]
+  },
+  {
+    "id": "H07",
+    "question": "How many paid sick leave days are available to full-time employees annually?",
+    "answerable": true,
+    "expected_chunk_id": "HR-011",
+    "required_fact_groups": [
+      [
+        "10 paid sick leave days",
+        "10 days",
+        "ten days"
+      ]
+    ]
+  },
+  {
+    "id": "H08",
+    "question": "What exact monthly equipment allowance does the remote work policy provide?",
+    "answerable": false,
+    "expected_chunk_id": null,
+    "required_fact_groups": []
+  },
+  {
+    "id": "H09",
+    "question": "Which exact restaurant and meal categories are eligible for travel reimbursement?",
+    "answerable": false,
+    "expected_chunk_id": null,
+    "required_fact_groups": []
+  },
+  {
+    "id": "H10",
+    "question": "What is the maximum permitted probation extension period in months?",
+    "answerable": false,
+    "expected_chunk_id": null,
+    "required_fact_groups": []
+  }
+]
